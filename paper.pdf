@@ -1,0 +1,1100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 8 /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>
+endobj
+7 0 obj
+<< /Length 5218 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(1  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 707.00 Td /F2 21.00 Tf
+(One-bit Gray codes for q-decreasing words) Tj
+ET
+BT .03 .32 .35 rg 55.00 687.00 Td /F1 12.00 Tf
+(dIHlHIb) Tj
+ET
+BT .08 .13 .20 rg 55.00 663.00 Td /F2 16.00 Tf
+(1   The question and the result) Tj
+ET
+BT .08 .13 .20 rg 55.00 637.75 Td /F1 12.25 Tf
+(Baril, Kirgizov and Vajnovszki [1] proved that one bit suffices for q = 1 and three bits suffice for all) Tj
+ET
+BT .08 .13 .20 rg 55.00 622.07 Td /F1 12.25 Tf
+(positive integers q. Their Conjecture 1 asks whether one bit always suffices. We take q integral, as in) Tj
+ET
+BT .08 .13 .20 rg 55.00 606.39 Td /F1 12.25 Tf
+(Kirgizov [2] and problem P16 of the survey [5]. Wong, Liu, Lam and Im [3] gave a cyclic two-bit) Tj
+ET
+BT .08 .13 .20 rg 55.00 590.71 Td /F1 12.25 Tf
+(order for all real q > 0. Liu and coauthors [4, Theorem 21] state a constant amortized time bound for) Tj
+ET
+BT .08 .13 .20 rg 55.00 575.03 Td /F1 12.25 Tf
+(two-bit generation and defer the details. A two-bit step need not split into one-bit steps inside the set) Tj
+ET
+BT .08 .13 .20 rg 55.00 559.35 Td /F1 12.25 Tf
+(without repetition.) Tj
+ET
+BT .08 .13 .20 rg 55.00 536.67 Td /F1 12.25 Tf
+(In a binary word consider each entire run of a > 0 zeros and the entire run of b ones immediately after) Tj
+ET
+BT .08 .13 .20 rg 55.00 520.99 Td /F1 12.25 Tf
+(it. Use b = 0 for trailing zeros. The word is q-decreasing if b < qa for every such pair, including pairs) Tj
+ET
+BT .08 .13 .20 rg 55.00 505.31 Td /F1 12.25 Tf
+(ending at the last bit. Initial ones are free. Write W\(q,n\) for the set of these words of length n. At n = 0) Tj
+ET
+BT .08 .13 .20 rg 55.00 489.63 Td /F1 12.25 Tf
+(this set contains just the empty word.) Tj
+ET
+.93 .96 .97 rg 55.00 397.48 502.00 78.72 re f
+.03 .32 .35 rg 55.00 397.48 3.00 78.72 re f
+BT .08 .13 .20 rg 68.00 455.95 Td /F1 12.25 Tf
+(THEOREM 1 For all integers q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 1 and n ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 0, the words of W\(q,n\) admit a listing without) Tj
+ET
+BT .08 .13 .20 rg 68.00 440.27 Td /F1 12.25 Tf
+(repetitions in which consecutive words differ in exactly one coordinate. For q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2 the) Tj
+ET
+BT .08 .13 .20 rg 68.00 424.59 Td /F1 12.25 Tf
+(construction below has both ends zero beyond the first four coordinates, or beyond the first three) Tj
+ET
+BT .08 .13 .20 rg 68.00 408.91 Td /F1 12.25 Tf
+(when q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 3.) Tj
+ET
+BT .08 .13 .20 rg 55.00 376.23 Td /F1 12.25 Tf
+(This proves the integer conjecture. We use [1, Theorem 4] for q = 1 and the singleton list at n = 0. For) Tj
+ET
+BT .08 .13 .20 rg 55.00 360.55 Td /F1 12.25 Tf
+(q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2 the two text files certify an induction and give a generator with constant amortized work per) Tj
+ET
+BT .08 .13 .20 rg 55.00 344.87 Td /F1 12.25 Tf
+(word for flip output, as specified in Section 7. The central step is to cover all local trees by finitely) Tj
+ET
+BT .08 .13 .20 rg 55.00 329.19 Td /F1 12.25 Tf
+(many cases while retaining enough information about their endpoints.) Tj
+ET
+BT .03 .32 .35 rg 55.00 304.76 Td /F2 12.00 Tf
+(Example) Tj
+ET
+BT .08 .13 .20 rg 55.00 285.51 Td /F1 12.25 Tf
+(For q = 2 and n = 4, the generator visits the following thirteen words. Read across the line break.) Tj
+ET
+BT .08 .13 .20 rg 67.00 261.38 Td /F3 10.70 Tf
+(0000  0100  0101  0001  0011  0010) Tj
+ET
+BT .08 .13 .20 rg 67.00 248.22 Td /F3 10.70 Tf
+(1010  1110  1111  1101  1001  1000  1100) Tj
+ET
+BT .08 .13 .20 rg 55.00 224.51 Td /F1 12.25 Tf
+(Here the join changes the first bit. At q = 2 and n = 10 no one-bit listing keeps every prefix class) Tj
+ET
+BT .08 .13 .20 rg 55.00 208.83 Td /F1 12.25 Tf
+(contiguous. To check this, start each leaf with its singleton path and at each fork join every pair of) Tj
+ET
+BT .08 .13 .20 rg 55.00 193.15 Td /F1 12.25 Tf
+(child paths in both orders whenever the boundary words agree after the fork bit. Keeping just the) Tj
+ET
+BT .08 .13 .20 rg 55.00 177.47 Td /F1 12.25 Tf
+(possible ordered ends is exact. The root counts at lengths 8, 9, 10 are 2, 2, 0 \(test.cjs\). Our) Tj
+ET
+BT .08 .13 .20 rg 55.00 161.79 Td /F1 12.25 Tf
+(construction can subdivide the two halves before choosing an order. It reads three tree levels to) Tj
+ET
+BT .08 .13 .20 rg 55.00 146.11 Td /F1 12.25 Tf
+(choose end conditions and three further levels to justify them.) Tj
+ET
+BT .03 .32 .35 rg 55.00 121.68 Td /F2 12.00 Tf
+(Verification status) Tj
+ET
+BT .08 .13 .20 rg 55.00 102.43 Td /F1 12.25 Tf
+(The proofs, programs and text were produced with heavy use of AI systems. An independent AI) Tj
+ET
+BT .08 .13 .20 rg 55.00 86.75 Td /F1 12.25 Tf
+(review rederived the proofs and replayed the certificates with separate code. No human expert or) Tj
+ET
+BT .08 .13 .20 rg 55.00 71.07 Td /F1 12.25 Tf
+(journal has reviewed this work.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4469 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(2  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(2   A residual language and its sign) Tj
+ET
+BT .08 .13 .20 rg 55.00 685.75 Td /F1 12.25 Tf
+(Fix q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2 and put L = q + 2. Each node in the prefix tree describes a set of admissible suffixes of some) Tj
+ET
+BT .08 .13 .20 rg 55.00 670.07 Td /F1 12.25 Tf
+(remaining length r. We use two kinds of state.) Tj
+ET
+.03 .32 .35 rg 57.00 650.58 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 647.39 Td /F1 12.25 Tf
+(B\(i\) permits fewer than i leading ones, followed by the usual constraint from the first zero onward.) Tj
+ET
+BT .08 .13 .20 rg 71.00 631.71 Td /F1 12.25 Tf
+(The index i is a positive integer or ) Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(. The initial state is B\() Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(\).) Tj
+ET
+.03 .32 .35 rg 57.00 612.22 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 609.03 Td /F1 12.25 Tf
+(F\(a\) records a positive run of a zeros immediately preceding the suffix. Further zeros extend this) Tj
+ET
+BT .08 .13 .20 rg 71.00 593.35 Td /F1 12.25 Tf
+(run. All indices a are positive integers.) Tj
+ET
+BT .08 .13 .20 rg 55.00 570.67 Td /F1 12.25 Tf
+(At r = 0 every state accepts just the empty word. At r > 0, use the following children, decreasing r by) Tj
+ET
+BT .08 .13 .20 rg 55.00 554.99 Td /F1 12.25 Tf
+(one. A missing child means no words. The expression ) Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+( - 1 means ) Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(.) Tj
+ET
+BT .08 .13 .20 rg 67.00 530.86 Td /F3 10.70 Tf
+(state       after 0        after 1) Tj
+ET
+BT .08 .13 .20 rg 67.00 517.70 Td /F3 10.70 Tf
+(B\(i\)        F\(1\)           B\(i-1\) if i > 1, else missing) Tj
+ET
+BT .08 .13 .20 rg 67.00 504.54 Td /F3 10.70 Tf
+(F\(a\)        F\(a+1\)         B\(qa-1\)) Tj
+ET
+BT .08 .13 .20 rg 55.00 480.83 Td /F1 12.25 Tf
+(The last entry follows because after one 1 there may be fewer than qa - 1 further ones. This also) Tj
+ET
+BT .08 .13 .20 rg 55.00 465.15 Td /F1 12.25 Tf
+(proves by scanning a word that the initial tree has exactly W\(q,n\) as its leaves.) Tj
+ET
+BT .03 .32 .35 rg 55.00 440.72 Td /F2 12.00 Tf
+(Lemma 2   Signs of the suffix sets) Tj
+ET
+BT .08 .13 .20 rg 55.00 421.47 Td /F1 12.25 Tf
+(For an integer t, define D\(t\) as the indicator that t is nonnegative and divisible by L. Define C\(t\) as the) Tj
+ET
+BT .08 .13 .20 rg 55.00 405.79 Td /F1 12.25 Tf
+(indicator that t is nonnegative and has residue 0 or L - 1. Both are zero on negative arguments,) Tj
+ET
+BT .08 .13 .20 rg 55.00 390.11 Td /F1 12.25 Tf
+(including negative ) Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(.) Tj
+ET
+BT .08 .13 .20 rg 55.00 367.43 Td /F1 12.25 Tf
+(The sign of a state is its number of even-weight suffixes minus its number of odd-weight suffixes.) Tj
+ET
+BT .08 .13 .20 rg 55.00 351.75 Td /F1 12.25 Tf
+(Multiplying that sign by \(-1\)) Tj
+4.41 Ts /F1 7.96 Tf (r) Tj 0 Ts /F1 12.25 Tf
+( gives the following normalized value.) Tj
+ET
+BT .08 .13 .20 rg 67.00 327.62 Td /F3 10.70 Tf
+(B\(i\)       C\(r\) - C\(r-i\)) Tj
+ET
+BT .08 .13 .20 rg 67.00 314.46 Td /F3 10.70 Tf
+(F\(a\)       D\(r\) - D\(r-qa\)) Tj
+ET
+BT .08 .13 .20 rg 55.00 290.75 Td /F1 12.25 Tf
+(In particular each sign belongs to {-1,0,1}. For the proof, at r = 0 both expressions are 1. At positive r) Tj
+ET
+BT .08 .13 .20 rg 55.00 275.07 Td /F1 12.25 Tf
+(the normalized value is the value at the 1-child minus the value at the 0-child. Use 0 for an absent) Tj
+ET
+BT .08 .13 .20 rg 55.00 259.39 Td /F1 12.25 Tf
+(child. The following identities verify the recursion.) Tj
+ET
+BT .08 .13 .20 rg 67.00 235.26 Td /F3 10.70 Tf
+(C\(r-1\) - D\(r-1\) = D\(r\)) Tj
+ET
+BT .08 .13 .20 rg 67.00 222.09 Td /F3 10.70 Tf
+(D\(r-1-q\) = C\(r\) - D\(r\)) Tj
+ET
+BT .08 .13 .20 rg 67.00 208.93 Td /F3 10.70 Tf
+(C\(t\) - D\(t-L+1\) = D\(t\)     for every integer t) Tj
+ET
+BT .08 .13 .20 rg 55.00 185.22 Td /F1 12.25 Tf
+(Indeed the B row gives D\(r\) + D\(r-1-q\) - C\(r-i\), also when i = 1. The F row gives D\(r\) - C\(r-qa\) +) Tj
+ET
+BT .08 .13 .20 rg 55.00 169.54 Td /F1 12.25 Tf
+(D\(r-qa-L+1\). This proves both formulas. We use ordinary signs in all tree labels below.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4884 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(3  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(3   Certifying paths with fixed ends) Tj
+ET
+BT .08 .13 .20 rg 55.00 685.75 Td /F1 12.25 Tf
+(Truncate the prefix tree at depth h. Mark every terminal by E, even at the cutoff. Mark a nonterminal) Tj
+ET
+BT .08 .13 .20 rg 55.00 670.07 Td /F1 12.25 Tf
+(at the cutoff by its sign \(+, 0 or -\). Above the cutoff write \(xy\) for a node with zero child x and one) Tj
+ET
+BT .08 .13 .20 rg 55.00 654.39 Td /F1 12.25 Tf
+(child y, using _ for a missing child. Call the depth-three description the type. The depth-six) Tj
+ET
+BT .08 .13 .20 rg 55.00 638.71 Td /F1 12.25 Tf
+(description determines the type at every present prefix of length at most three. To recover a sign, use) Tj
+ET
+BT .08 .13 .20 rg 55.00 623.03 Td /F1 12.25 Tf
+(1 at E, 0 for missing and the sign at the 0-child minus that at the 1-child at a fork.) Tj
+ET
+BT .08 .13 .20 rg 55.00 600.35 Td /F1 12.25 Tf
+(For endpoint codes, the leftmost symbol is bit zero. A nonnegative integer u specifies the word of) Tj
+ET
+BT .08 .13 .20 rg 55.00 584.67 Td /F1 12.25 Tf
+(length r with these low bits, padded on the right with zeros. It is required that u < 2) Tj
+4.41 Ts /F1 7.96 Tf (r) Tj 0 Ts /F1 12.25 Tf
+(. The certificate) Tj
+ET
+BT .08 .13 .20 rg 55.00 568.99 Td /F1 12.25 Tf
+(assigns some types a set of unordered pairs uv. Each pair requires a spanning path with those) Tj
+ET
+BT .08 .13 .20 rg 55.00 553.31 Td /F1 12.25 Tf
+(endpoints for every occurrence of the type. We can reverse a path to use either orientation.) Tj
+ET
+BT .03 .32 .35 rg 55.00 528.88 Td /F2 12.00 Tf
+(Local test) Tj
+ET
+BT .08 .13 .20 rg 55.00 509.63 Td /F1 12.25 Tf
+(For each depth-six description and each required pair at its root, choose one of the listed routes. A) Tj
+ET
+BT .08 .13 .20 rg 55.00 493.95 Td /F1 12.25 Tf
+(route is a sequence of triples \(p,x,y\).) Tj
+ET
+.03 .32 .35 rg 57.00 474.46 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 471.27 Td /F1 12.25 Tf
+(The binary digits of p after the leading 1 specify a present prefix P of length one to three, in) Tj
+ET
+BT .08 .13 .20 rg 71.00 455.59 Td /F1 12.25 Tf
+(reading order. The selected prefixes must partition the leaves. Check that every present branch) Tj
+ET
+BT .08 .13 .20 rg 71.00 439.91 Td /F1 12.25 Tf
+(down to depth three or earlier termination has exactly one selected ancestor, counting itself.) Tj
+ET
+BT .08 .13 .20 rg 71.00 424.23 Td /F1 12.25 Tf
+(Repeated selections are forbidden.) Tj
+ET
+.03 .32 .35 rg 57.00 404.74 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 401.55 Td /F1 12.25 Tf
+(The type at P must require the pair xy, in either order. Let b\(P\) be the endpoint code of P and d its) Tj
+ET
+BT .08 .13 .20 rg 71.00 385.87 Td /F1 12.25 Tf
+(length. The corresponding piece starts and ends at the following codes.) Tj
+ET
+BT .08 .13 .20 rg 67.00 361.74 Td /F3 10.70 Tf
+(attach\(P,x\) = b\(P\) + 2^d x      and      attach\(P,y\)) Tj
+ET
+.03 .32 .35 rg 57.00 341.21 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 338.03 Td /F1 12.25 Tf
+(The first start and last end must equal u and v. At every join the exclusive-or of the preceding end) Tj
+ET
+BT .08 .13 .20 rg 71.00 322.35 Td /F1 12.25 Tf
+(and the next start must be a positive power of two.) Tj
+ET
+BT .08 .13 .20 rg 55.00 299.67 Td /F1 12.25 Tf
+(At E require exactly 00, with no route. At every initial type require at least one pair meeting the) Tj
+ET
+BT .08 .13 .20 rg 55.00 283.99 Td /F1 12.25 Tf
+(bound in Section 6.1. The cover must preserve which descriptions are needed as initial ones.) Tj
+ET
+.93 .96 .97 rg 55.00 223.20 502.00 47.36 re f
+.03 .32 .35 rg 55.00 223.20 3.00 47.36 re f
+BT .08 .13 .20 rg 68.00 250.31 Td /F1 12.25 Tf
+(LIFTING LEMMA If these tests pass on a cover of all actual depth-six descriptions, every) Tj
+ET
+BT .08 .13 .20 rg 68.00 234.63 Td /F1 12.25 Tf
+(required pair is realized.) Tj
+ET
+BT .08 .13 .20 rg 55.00 201.95 Td /F1 12.25 Tf
+(Induct on r. At E take the singleton list. Every selected prefix has positive length. By induction its) Tj
+ET
+BT .08 .13 .20 rg 55.00 186.27 Td /F1 12.25 Tf
+(suffix path exists with both codes in range. Prepending P gives exactly the two attached codes, now in) Tj
+ET
+BT .08 .13 .20 rg 55.00 170.59 Td /F1 12.25 Tf
+(range for r. The partition gives coverage and uniqueness, and the join test gives distance one.) Tj
+ET
+BT .08 .13 .20 rg 55.00 154.91 Td /F1 12.25 Tf
+(Concatenation proves the assertion, including the endpoint bound. A type with no requirement costs) Tj
+ET
+BT .08 .13 .20 rg 55.00 139.23 Td /F1 12.25 Tf
+(nothing and cannot be used as a piece.) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 5037 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(4  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(4   Which descriptions must be checked?) Tj
+ET
+BT .08 .13 .20 rg 55.00 685.75 Td /F1 12.25 Tf
+(The next two sections give a finite cover. It may include descriptions that never occur. In generating) Tj
+ET
+BT .08 .13 .20 rg 55.00 670.07 Td /F1 12.25 Tf
+(the cover, r always denotes the length at the root of the local tree. Use the transition table in Section 2) Tj
+ET
+BT .08 .13 .20 rg 55.00 654.39 Td /F1 12.25 Tf
+(to depth six or termination. When r > 6, put m = r - 6. At a depth-six leaf use the ordinary sign from) Tj
+ET
+BT .08 .13 .20 rg 55.00 638.71 Td /F1 12.25 Tf
+(Lemma 2, including the factor \(-1\)) Tj
+4.41 Ts /F1 7.96 Tf (m) Tj 0 Ts /F1 12.25 Tf
+(. We call the subtracted indicator in the normalized formula the) Tj
+ET
+BT .08 .13 .20 rg 55.00 623.03 Td /F1 12.25 Tf
+(loss.) Tj
+ET
+BT .03 .32 .35 rg 55.00 598.60 Td /F2 12.00 Tf
+(4.1   The initial state of a local tree) Tj
+ET
+BT .08 .13 .20 rg 55.00 579.35 Td /F1 12.25 Tf
+(Always include B\() Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(\), the only state needed to mark initial types for the theorem. Also include B\(i\)) Tj
+ET
+BT .08 .13 .20 rg 55.00 563.67 Td /F1 12.25 Tf
+(for 1 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( i ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6 and F\(a\) for qa ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6. The following extra cases suffice for all remaining indices.) Tj
+ET
+.03 .32 .35 rg 57.00 544.18 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 540.99 Td /F1 12.25 Tf
+(For finite i > 6, use B\(7\) for the shape. At the leaf 111111 allow loss 1 as well as 0. Elsewhere the) Tj
+ET
+BT .08 .13 .20 rg 71.00 525.31 Td /F1 12.25 Tf
+(first zero erases the initial bound. Loss 0 on that exceptional leaf gives the B\() Tj
+/F4 12.25 Tf (\245) Tj /F1 12.25 Tf
+(\) tree.) Tj
+ET
+.03 .32 .35 rg 57.00 505.82 4.00 4.00 re f
+BT .08 .13 .20 rg 71.00 502.63 Td /F1 12.25 Tf
+(For qa > 6, use F\(7\) for the shape. If a 1 is immediately followed by a 0 in the prefix, the state has) Tj
+ET
+BT .08 .13 .20 rg 71.00 486.95 Td /F1 12.25 Tf
+(reset to F\(1\) there. Only prefixes consisting of j zeros and then 6 - j ones retain information about) Tj
+ET
+BT .08 .13 .20 rg 71.00 471.27 Td /F1 12.25 Tf
+(a. At these seven leaves use a joint pattern of losses as specified below.) Tj
+ET
+BT .08 .13 .20 rg 55.00 448.59 Td /F1 12.25 Tf
+(When r ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6 all present leaves are terminals. Use just the shapes and ignore loss choices. For a large B) Tj
+ET
+BT .08 .13 .20 rg 55.00 432.91 Td /F1 12.25 Tf
+(or F index the first six bits cannot exhaust the allowance before a reset. Conversely a small B\(i\) with i) Tj
+ET
+BT .08 .13 .20 rg 55.00 417.23 Td /F1 12.25 Tf
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6 cannot reach depth six on ones alone. Thus every surviving six-bit path from a finite small B has) Tj
+ET
+BT .08 .13 .20 rg 55.00 401.55 Td /F1 12.25 Tf
+(reached a zero and reset.) Tj
+ET
+BT .03 .32 .35 rg 55.00 377.12 Td /F2 12.00 Tf
+(4.2   The seven exceptional leaves) Tj
+ET
+BT .08 .13 .20 rg 55.00 357.87 Td /F1 12.25 Tf
+(For a true F\(a\) with qa > 6 put t = r - qa. After j zeros and 6 - j ones the state for j < 6 is B\(q\(a+j\) -) Tj
+ET
+BT .08 .13 .20 rg 55.00 342.19 Td /F1 12.25 Tf
+(\(6-j\)\). At j = 6 it is F\(a+6\). The losses therefore form this vector.) Tj
+ET
+BT .08 .13 .20 rg 67.00 318.06 Td /F3 10.70 Tf
+(position j = 0,...,5     C\(t - j\(q+1\)\)) Tj
+ET
+BT .08 .13 .20 rg 67.00 304.90 Td /F3 10.70 Tf
+(position j = 6           D\(t - 6\(q+1\)\)) Tj
+ET
+BT .08 .13 .20 rg 55.00 281.19 Td /F1 12.25 Tf
+(For fixed q, take every vector arising from -1 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( t < 7L, independently of r. Indeed negative t gives the) Tj
+ET
+BT .08 .13 .20 rg 55.00 265.51 Td /F1 12.25 Tf
+(zero vector. For t ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 7L one may replace t by the congruent integer in [6L,7L\). All arguments then stay) Tj
+ET
+BT .08 .13 .20 rg 55.00 249.83 Td /F1 12.25 Tf
+(nonnegative. This proves the claimed coverage of initial states of local trees, without a bound on their) Tj
+ET
+BT .08 .13 .20 rg 55.00 234.15 Td /F1 12.25 Tf
+(true indices.) Tj
+ET
+BT .03 .32 .35 rg 55.00 209.72 Td /F2 12.00 Tf
+(Example of a reset) Tj
+ET
+BT .08 .13 .20 rg 55.00 190.47 Td /F1 12.25 Tf
+(From a large F state the prefix 001111 keeps the old parameter. Its loss is C\(t - 2\(q+1\)\). In contrast) Tj
+ET
+BT .08 .13 .20 rg 55.00 174.79 Td /F1 12.25 Tf
+(001101 resets at the fifth bit and ends in B\(q-1\). This leaf uses C\(m-q+1\) irrespective of the old zero) Tj
+ET
+BT .08 .13 .20 rg 55.00 159.11 Td /F1 12.25 Tf
+(count. Only the seven prefixes with no reset need the joint pattern.) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4836 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(5  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(5   Bounding the two remaining parameters) Tj
+ET
+.93 .96 .97 rg 55.00 647.64 502.00 47.36 re f
+.03 .32 .35 rg 55.00 647.64 3.00 47.36 re f
+BT .08 .13 .20 rg 68.00 674.75 Td /F1 12.25 Tf
+(FINITE COVER LEMMA It suffices to generate the descriptions of Section 4 for 2 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( q ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 14 and) Tj
+ET
+BT .08 .13 .20 rg 68.00 659.07 Td /F1 12.25 Tf
+(0 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( r ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6 + 8L, using separate tables for q = 2 and q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 3.) Tj
+ET
+BT .08 .13 .20 rg 55.00 626.39 Td /F1 12.25 Tf
+(For fixed q, if m = r - 6 exceeds 8L, replace m by the integer in \(6L,8L] congruent modulo 2L. This) Tj
+ET
+BT .08 .13 .20 rg 55.00 610.71 Td /F1 12.25 Tf
+(preserves its parity. After a reset, ordinary losses at depth six have arguments m - i or m - qa with the) Tj
+ET
+BT .08 .13 .20 rg 55.00 595.03 Td /F1 12.25 Tf
+(subtracted index at most 6q. Indeed, at most six zeros can have accumulated. Large finite parameters) Tj
+ET
+BT .08 .13 .20 rg 55.00 579.35 Td /F1 12.25 Tf
+(without a reset use the exceptional rule. A small initial F can also reach a zero count exceeding six) Tj
+ET
+BT .08 .13 .20 rg 55.00 563.67 Td /F1 12.25 Tf
+(without a reset, so we detail that boundary next.) Tj
+ET
+BT .03 .32 .35 rg 55.00 539.24 Td /F2 12.00 Tf
+(Small initial F with no reset) Tj
+ET
+BT .08 .13 .20 rg 55.00 519.99 Td /F1 12.25 Tf
+(If the initial a satisfies qa ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6, its later bound is at most qa + 6q ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6 + 6q < 6L. Thus the same) Tj
+ET
+BT .08 .13 .20 rg 55.00 504.31 Td /F1 12.25 Tf
+(replacement is valid in this case as well. Ordinary indicators are unchanged since all the affected) Tj
+ET
+BT .08 .13 .20 rg 55.00 488.63 Td /F1 12.25 Tf
+(arguments remain nonnegative. The independent exceptional choices need no adjustment.) Tj
+ET
+BT .03 .32 .35 rg 55.00 464.20 Td /F2 12.00 Tf
+(Large q) Tj
+ET
+BT .08 .13 .20 rg 55.00 444.95 Td /F1 12.25 Tf
+(Suppose q > 14. Use q' = 13 for odd q and 14 for even q, and put L' = q' + 2. A reset within six bits) Tj
+ET
+BT .08 .13 .20 rg 55.00 429.27 Td /F1 12.25 Tf
+(cannot exhaust a new allowance. There are no small initial F states. Thus the shape is preserved, also) Tj
+ET
+BT .08 .13 .20 rg 55.00 413.59 Td /F1 12.25 Tf
+(when r ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6. For r > 6 we may assume 1 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( m ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 8L. Write) Tj
+ET
+BT .08 .13 .20 rg 67.00 389.46 Td /F3 10.70 Tf
+(m = zL - h,       1 <= z <= 8,       0 <= h < L.) Tj
+ET
+BT .08 .13 .20 rg 55.00 365.75 Td /F1 12.25 Tf
+(The ordinary indicators at depth six are D\(m\), C\(m\) and losses after a reset. After a reset there is a) Tj
+ET
+BT .08 .13 .20 rg 55.00 350.07 Td /F1 12.25 Tf
+(final block of a ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 1 zeros followed by b ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 0 ones with a+b ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 6. Its loss is D\(m-qa\) when b = 0, and) Tj
+ET
+BT .08 .13 .20 rg 55.00 334.39 Td /F1 12.25 Tf
+(C\(m-qa+b\) otherwise. For the D test use c = 0. For the C test try c = 0 and 1, where 1 detects residue) Tj
+ET
+BT .08 .13 .20 rg 55.00 318.71 Td /F1 12.25 Tf
+(L - 1. A hit occurs exactly when) Tj
+ET
+BT .08 .13 .20 rg 67.00 294.58 Td /F3 10.70 Tf
+(h = 2a + b + c       and       z >= a + c.) Tj
+ET
+BT .08 .13 .20 rg 55.00 270.87 Td /F1 12.25 Tf
+(Indeed the argument is \(z-a\)L + 2a + b - h and must equal a nonnegative multiple of L minus c, with) Tj
+ET
+BT .08 .13 .20 rg 55.00 255.19 Td /F1 12.25 Tf
+(the result nonnegative. The offset is at most 12. The baseline tests have the same rule with a = b = 0) Tj
+ET
+BT .08 .13 .20 rg 55.00 239.51 Td /F1 12.25 Tf
+(and their own choices of c.) Tj
+ET
+BT .03 .32 .35 rg 55.00 215.08 Td /F2 12.00 Tf
+(Why the offset stops at twelve) Tj
+ET
+BT .08 .13 .20 rg 55.00 195.83 Td /F1 12.25 Tf
+(If b = 0 the offset is 2a ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 12. Otherwise 2a + b + c ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 2\(a+b\) since c ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 1 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( b. In particular the all-zero) Tj
+ET
+BT .08 .13 .20 rg 55.00 180.15 Td /F1 12.25 Tf
+(prefix from a B state reaches a = 6. Discarding the offset 12 would miss this boundary case.) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 4677 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(6  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(6   Completion of the finite proof) Tj
+ET
+BT .08 .13 .20 rg 55.00 685.75 Td /F1 12.25 Tf
+(Set h' = h when h ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( 12. Otherwise choose h' from 13,14 of the same parity as h. Both choices are) Tj
+ET
+BT .08 .13 .20 rg 55.00 670.07 Td /F1 12.25 Tf
+(below L'. Take m' = zL' - h'. It lies in [1,8L'], preserves the parity of m and gives exactly the same) Tj
+ET
+BT .08 .13 .20 rg 55.00 654.39 Td /F1 12.25 Tf
+(hits. This handles every ordinary label, including new runs starting at the very first zero of a B state.) Tj
+ET
+BT .08 .13 .20 rg 55.00 638.71 Td /F1 12.25 Tf
+(The free root stays free, so initial descriptions are covered as initial ones.) Tj
+ET
+BT .08 .13 .20 rg 55.00 616.03 Td /F1 12.25 Tf
+(For the large F exceptions write nonnegative t = wL - f with 0 ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( f < L. At position j the argument is) Tj
+ET
+BT .08 .13 .20 rg 67.00 591.90 Td /F3 10.70 Tf
+(\(w-j\)L + j - f.) Tj
+ET
+BT .08 .13 .20 rg 55.00 568.19 Td /F1 12.25 Tf
+(The hit test is f = j + c and w ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( j + c, where c = 0 or 1 for j < 6 and only c = 0 for j = 6. This uses q+1) Tj
+ET
+BT .08 .13 .20 rg 55.00 552.51 Td /F1 12.25 Tf
+(= L-1 and L > 12. If f > 6 the vector is zero. Otherwise keeping f and w with L' in place of L gives the) Tj
+ET
+BT .08 .13 .20 rg 55.00 536.83 Td /F1 12.25 Tf
+(same vector. If needed use the reduction of Section 4.2. Negative t gives zero directly. This finishes) Tj
+ET
+BT .08 .13 .20 rg 55.00 521.15 Td /F1 12.25 Tf
+(the finite cover lemma.) Tj
+ET
+BT .03 .32 .35 rg 55.00 496.72 Td /F2 12.00 Tf
+(6.1   Certificate and results) Tj
+ET
+BT .08 .13 .20 rg 55.00 477.47 Td /F1 12.25 Tf
+(Use two.txt for q = 2 and many.txt for the remaining q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 3. A line gives a type, two endpoint digits in) Tj
+ET
+BT .08 .13 .20 rg 55.00 461.79 Td /F1 12.25 Tf
+(increasing or equal order, and space-separated alternative routes. Each route concatenates triples of) Tj
+ET
+BT .08 .13 .20 rg 55.00 446.11 Td /F1 12.25 Tf
+(single digits in base 32, with alphabet 0 through 9 then a through v. The rules in Section 3 are) Tj
+ET
+BT .08 .13 .20 rg 55.00 430.43 Td /F1 12.25 Tf
+(sufficient to check the entire data set.) Tj
+ET
+BT .08 .13 .20 rg 67.00 406.30 Td /F3 10.70 Tf
+(                                      two.txt    many.txt) Tj
+ET
+BT .08 .13 .20 rg 67.00 393.14 Td /F3 10.70 Tf
+(distinct depth-six descriptions           233        1855) Tj
+ET
+BT .08 .13 .20 rg 67.00 379.98 Td /F3 10.70 Tf
+(types at their roots                       62         146) Tj
+ET
+BT .08 .13 .20 rg 67.00 366.82 Td /F3 10.70 Tf
+(initial types                               9          26) Tj
+ET
+BT .08 .13 .20 rg 67.00 353.66 Td /F3 10.70 Tf
+(required pairs, including E               131         307) Tj
+ET
+BT .08 .13 .20 rg 67.00 340.49 Td /F3 10.70 Tf
+(alternative routes                        167         806) Tj
+ET
+BT .08 .13 .20 rg 67.00 327.33 Td /F3 10.70 Tf
+(nonterminal description/pair checks       550        5939) Tj
+ET
+BT .03 .32 .35 rg 55.00 301.87 Td /F2 12.00 Tf
+(Replay procedure) Tj
+ET
+BT .08 .13 .20 rg 67.00 281.17 Td /F3 10.70 Tf
+(for each tree in the cover, and each pair for its type) Tj
+ET
+BT .08 .13 .20 rg 67.00 268.01 Td /F3 10.70 Tf
+(    at E check the singleton rule) Tj
+ET
+BT .08 .13 .20 rg 67.00 254.85 Td /F3 10.70 Tf
+(    otherwise find a listed route passing all local tests) Tj
+ET
+BT .08 .13 .20 rg 67.00 241.69 Td /F3 10.70 Tf
+(for each initial type check the existence of a short pair) Tj
+ET
+BT .08 .13 .20 rg 55.00 217.98 Td /F1 12.25 Tf
+(The supplied verify.cjs enumerates the cover, decodes the files and checks all these obligations. Every) Tj
+ET
+BT .08 .13 .20 rg 55.00 202.30 Td /F1 12.25 Tf
+(listed alternative passes on at least one description. No search heuristic enters verification. The lifting) Tj
+ET
+BT .08 .13 .20 rg 55.00 186.62 Td /F1 12.25 Tf
+(lemma proves existence at each initial type. Each initial type has a pair with both codes below 16 in) Tj
+ET
+BT .08 .13 .20 rg 55.00 170.94 Td /F1 12.25 Tf
+(two.txt or below 8 in many.txt, respectively. The checker also tests these bounds. With the known q =) Tj
+ET
+BT .08 .13 .20 rg 55.00 155.26 Td /F1 12.25 Tf
+(1 case this proves Theorem 1.) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 5722 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(7  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(7   Using the construction) Tj
+ET
+BT .03 .32 .35 rg 55.00 684.00 Td /F2 12.00 Tf
+(Reading a rule) Tj
+ET
+BT .08 .13 .20 rg 55.00 664.75 Td /F1 12.25 Tf
+(In the four-bit example, the type is \(\(\(00\)\(0_\)\)\(\(0+\)\(00\)\)\). The line for endpoints 03 has route 202321.) Tj
+ET
+BT .08 .13 .20 rg 55.00 649.07 Td /F1 12.25 Tf
+(Its first triple uses prefix 0 and suffix codes 0 to 2. The second uses prefix 1 and codes 2 to 1. Thus) Tj
+ET
+BT .08 .13 .20 rg 55.00 633.39 Td /F1 12.25 Tf
+(the join is from 0010 to 1010 and the final word is 1100. This illustrates both the reading order of a) Tj
+ET
+BT .08 .13 .20 rg 55.00 617.71 Td /F1 12.25 Tf
+(prefix and the opposite numerical convention for the suffix bits.) Tj
+ET
+BT .03 .32 .35 rg 55.00 593.28 Td /F2 12.00 Tf
+(Generating flip positions) Tj
+ET
+BT .08 .13 .20 rg 55.00 574.03 Td /F1 12.25 Tf
+(At each node compute the types down to three levels below it, using Lemma 2 at the cutoffs. Choose) Tj
+ET
+BT .08 .13 .20 rg 55.00 558.35 Td /F1 12.25 Tf
+(a passing route. Traverse its pieces in order, reversing a subpath when necessary. Between pieces emit) Tj
+ET
+BT .08 .13 .20 rg 55.00 542.67 Td /F1 12.25 Tf
+(the position of the only set bit of the exclusive-or of the preceding end and the next start, translated by) Tj
+ET
+BT .08 .13 .20 rg 55.00 526.99 Td /F1 12.25 Tf
+(the length of the current prefix. This yields an initial word and a stream of single-coordinate updates.) Tj
+ET
+BT .08 .13 .20 rg 55.00 504.31 Td /F1 12.25 Tf
+(The encoder checks child availability and coverage at run time. Each stored route passed on at least) Tj
+ET
+BT .08 .13 .20 rg 55.00 488.63 Td /F1 12.25 Tf
+(one description. Its selected prefixes are therefore distinct and prefix-free, and its endpoint and join) Tj
+ET
+BT .08 .13 .20 rg 55.00 472.95 Td /F1 12.25 Tf
+(tests depend only on the triples. These properties survive reversal and hold wherever the route is used.) Tj
+ET
+BT .08 .13 .20 rg 55.00 450.27 Td /F1 12.25 Tf
+(Fix an integer q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2. After reading q, cap it at max\(2,n+1\). If this changes q, both languages are the) Tj
+ET
+BT .08 .13 .20 rg 55.00 434.59 Td /F1 12.25 Tf
+(full cube since b ) Tj
+/F4 12.25 Tf (\243) Tj /F1 12.25 Tf
+( n-1 in every tested pair. Only lengths 0 and 1 can change table groups, and the) Tj
+ET
+BT .08 .13 .20 rg 55.00 418.91 Td /F1 12.25 Tf
+(endpoint bounds are automatic there. State indices and products are bounded by a quadratic in n+1.) Tj
+ET
+BT .08 .13 .20 rg 55.00 403.23 Td /F1 12.25 Tf
+(Assume a word RAM with constant-time integer arithmetic including remainder on words of) Tj
+ET
+BT .08 .13 .20 rg 55.00 387.55 Td /F1 12.25 Tf
+(O\(log\(n+2\)\) bits, wide enough for these quantities. The tables are fixed. Each call inspects boundedly) Tj
+ET
+BT .08 .13 .20 rg 55.00 371.87 Td /F1 12.25 Tf
+(many nodes and alternatives and issues at most seven flips of its own.) Tj
+ET
+BT .08 .13 .20 rg 55.00 349.19 Td /F1 12.25 Tf
+(A one-piece route is possible only at B\(1\), since a single nonempty prefix cannot cover two branches.) Tj
+ET
+BT .08 .13 .20 rg 55.00 333.51 Td /F1 12.25 Tf
+(Its piece must be the zero child F\(1\), which either terminates or branches. Thus unary calls never) Tj
+ET
+BT .08 .13 .20 rg 55.00 317.83 Td /F1 12.25 Tf
+(follow each other. With M leaves there are at most M-1 branching calls and at most 2M-1 unary calls,) Tj
+ET
+BT .08 .13 .20 rg 55.00 302.15 Td /F1 12.25 Tf
+(by charging each unary call to its distinct nonunary child. Each leaf gives one word. There are M-1) Tj
+ET
+BT .08 .13 .20 rg 55.00 286.47 Td /F1 12.25 Tf
+(flips and O\(M\) operations, including O\(n+1\) initialization if the initial word is expanded, since all) Tj
+ET
+BT .08 .13 .20 rg 55.00 270.79 Td /F1 12.25 Tf
+(n+1 words consisting of ones followed by zeros occur. The stack uses O\(n+1\) machine words. This) Tj
+ET
+BT .08 .13 .20 rg 55.00 255.11 Td /F1 12.25 Tf
+(proves constant amortized time per word for flip output, uniform in the capped parameter.) Tj
+ET
+BT .03 .32 .35 rg 55.00 230.68 Td /F2 12.00 Tf
+(How the tables were found) Tj
+ET
+BT .08 .13 .20 rg 55.00 211.43 Td /F1 12.25 Tf
+(For each type we tried short endpoint codes of the correct parity. We repeatedly discarded pairs) Tj
+ET
+BT .08 .13 .20 rg 55.00 195.75 Td /F1 12.25 Tf
+(lacking a route on one of the descriptions of that type. A search through disjoint prefix pieces tests) Tj
+ET
+BT .08 .13 .20 rg 55.00 180.07 Td /F1 12.25 Tf
+(this condition. We then chose a short pair per initial type and closed the list under the child pairs of) Tj
+ET
+BT .08 .13 .20 rg 55.00 164.39 Td /F1 12.25 Tf
+(chosen witnesses. This explains the compact data files. The proof needs only their contents.) Tj
+ET
+BT .03 .32 .35 rg 55.00 139.96 Td /F2 12.00 Tf
+(Limits) Tj
+ET
+BT .08 .13 .20 rg 55.00 120.71 Td /F1 12.25 Tf
+(The order is linear. We make no claim of cyclicity, bounded worst-case delay, or constant amortized) Tj
+ET
+BT .08 .13 .20 rg 55.00 105.03 Td /F1 12.25 Tf
+(generation at q = 1. The time bound excludes input parsing, I/O and expansion of each word. The) Tj
+ET
+BT .08 .13 .20 rg 55.00 89.35 Td /F1 12.25 Tf
+(executable encoder covers q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2 and has finite machine limits. The integer theorem has no upper) Tj
+ET
+BT .08 .13 .20 rg 55.00 73.67 Td /F1 12.25 Tf
+(bound on n or q.) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 4528 >>
+stream
+BT .03 .32 .35 rg 55.00 751.00 Td /F2 8.60 Tf
+(CONSTRAINED CODES    /    COMBINATORIAL GENERATION) Tj
+ET
+BT .08 .13 .20 rg 517.00 751.00 Td /F2 9.00 Tf
+(dIHlHIb) Tj
+ET
+.03 .32 .35 rg 55.00 739.00 502.00 1.10 re f
+BT .03 .32 .35 rg 55.00 36.00 Td /F2 8.00 Tf
+(ONE-BIT GRAY CODES FOR q-DECREASING WORDS) Tj
+ET
+BT .08 .13 .20 rg 527.00 36.00 Td /F2 9.00 Tf
+(8  /  8) Tj
+ET
+BT .08 .13 .20 rg 55.00 711.00 Td /F2 16.00 Tf
+(8   Scope and verification) Tj
+ET
+BT .03 .32 .35 rg 55.00 684.00 Td /F2 12.00 Tf
+(Which conjecture?) Tj
+ET
+BT .08 .13 .20 rg 55.00 664.75 Td /F1 12.25 Tf
+(Conjecture 1 of [1] prints q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 1 without a domain symbol. The paper uses q+1 as a word length. The) Tj
+ET
+BT .08 .13 .20 rg 55.00 649.07 Td /F1 12.25 Tf
+(later journal restatement [2, Conjecture 4.1] specifies positive integers q and n ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 0. The survey [5]) Tj
+ET
+BT .08 .13 .20 rg 55.00 633.39 Td /F1 12.25 Tf
+(uses reversed words, which preserve Hamming distance. Dovgal and Kirgizov [6] discuss the) Tj
+ET
+BT .08 .13 .20 rg 55.00 617.71 Td /F1 12.25 Tf
+(outstanding case of natural q greater than one. Kirgizov [7, Conjecture 22] again states the question) Tj
+ET
+BT .08 .13 .20 rg 55.00 602.03 Td /F1 12.25 Tf
+(for positive integers.) Tj
+ET
+BT .08 .13 .20 rg 55.00 579.35 Td /F1 12.25 Tf
+(Extending the inequality to real parameters changes the answer even above one. For q = 3/2 and n = 7) Tj
+ET
+BT .08 .13 .20 rg 55.00 563.67 Td /F1 12.25 Tf
+(there are 37 words of even weight and 39 of odd weight. To reproduce these counts, scan the 128) Tj
+ET
+BT .08 .13 .20 rg 55.00 547.99 Td /F1 12.25 Tf
+(binary words and reject any pair of runs with 2b ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 3a. Every flip changes weight parity, so the counts) Tj
+ET
+BT .08 .13 .20 rg 55.00 532.31 Td /F1 12.25 Tf
+(in a one-bit listing could differ by at most one.) Tj
+ET
+BT .03 .32 .35 rg 55.00 507.88 Td /F2 12.00 Tf
+(What the checks establish) Tj
+ET
+BT .08 .13 .20 rg 55.00 488.63 Td /F1 12.25 Tf
+(The argument for unbounded parameters is in Sections 2\2266. The file independent.py checks the finite) Tj
+ET
+BT .08 .13 .20 rg 55.00 472.95 Td /F1 12.25 Tf
+(obligations using ordered arrays of leaves and disjoint intervals. It also expands routes and checks) Tj
+ET
+BT .08 .13 .20 rg 55.00 457.27 Td /F1 12.25 Tf
+(small listings against maximal runs directly, including a separate test of the cited construction at q =) Tj
+ET
+BT .08 .13 .20 rg 55.00 441.59 Td /F1 12.25 Tf
+(1. These listing tests are diagnostics. The theorem relies on the lifting argument, finite cover and) Tj
+ET
+BT .08 .13 .20 rg 55.00 425.91 Td /F1 12.25 Tf
+(certificate data for q ) Tj
+/F4 12.25 Tf (\263) Tj /F1 12.25 Tf
+( 2 and on [1] for q = 1.) Tj
+ET
+BT .03 .32 .35 rg 55.00 401.48 Td /F2 12.00 Tf
+(References) Tj
+ET
+BT .08 .13 .20 rg 55.00 383.33 Td /F1 11.15 Tf
+([1] J.-L. Baril, S. Kirgizov and V. Vajnovszki. Gray codes for Fibonacci q-decreasing words. Theoretical) Tj
+ET
+BT .08 .13 .20 rg 55.00 369.06 Td /F1 11.15 Tf
+(Computer Science 927 \(2022\), 120\226132. See arXiv:2010.09505v2, Definition 1, Theorem 4 and Conjecture 1,) Tj
+ET
+BT .08 .13 .20 rg 55.00 354.79 Td /F1 11.15 Tf
+(pp. 3, 15\22616.) Tj
+ET
+BT .08 .13 .20 rg 55.00 333.53 Td /F1 11.15 Tf
+([2] S. Kirgizov. Q-bonacci words and numbers. Fibonacci Quarterly 60\(5\), 2022, Conjecture 4.1, p. 193.) Tj
+ET
+BT .08 .13 .20 rg 55.00 312.26 Td /F1 11.15 Tf
+([3] D. Wong, B. Liu, C.-T. Lam and M. Im. Generating Cyclic 2-Gray Codes for Fibonacci q-Decreasing) Tj
+ET
+BT .08 .13 .20 rg 55.00 297.99 Td /F1 11.15 Tf
+(Words. WALCOM 2024. doi:10.1007/978-981-97-0566-5_8.) Tj
+ET
+BT .08 .13 .20 rg 55.00 276.72 Td /F1 11.15 Tf
+([4] B. Liu, D. Wong, C.-T. Lam and S.-K. Im. Generating a Cyclic 2-Gray Code for Lucas Words in Constant) Tj
+ET
+BT .08 .13 .20 rg 55.00 262.45 Td /F1 11.15 Tf
+(Amortized Time. CPM 2025, article 22, Section 5. doi:10.4230/LIPIcs.CPM.2025.22.) Tj
+ET
+BT .08 .13 .20 rg 55.00 241.18 Td /F1 11.15 Tf
+([5] T. M\374tze. Combinatorial Gray codes \227 an updated survey. arXiv:2202.01280v4, Section 3.16, p. 19.) Tj
+ET
+BT .08 .13 .20 rg 55.00 219.91 Td /F1 11.15 Tf
+([6] S. Dovgal and S. Kirgizov. Structure and growth of R-bonacci words. Electronic Journal of Combinatorics) Tj
+ET
+BT .08 .13 .20 rg 55.00 205.64 Td /F1 11.15 Tf
+(32\(3\), P3.32, 2025. See arXiv:2310.01213, p. 3.) Tj
+ET
+BT .08 .13 .20 rg 55.00 184.38 Td /F1 11.15 Tf
+([7] S. Kirgizov. Combinatorial contemplations. Habilitation manuscript, Dijon, 2026, pp. 71, 92.) Tj
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Author (dIHlHIb) /Title (One-bit Gray codes for q-decreasing words) >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000164 00000 n 
+0000000263 00000 n 
+0000000365 00000 n 
+0000000460 00000 n 
+0000000527 00000 n 
+0000005796 00000 n 
+0000005952 00000 n 
+0000010472 00000 n 
+0000010629 00000 n 
+0000015565 00000 n 
+0000015723 00000 n 
+0000020812 00000 n 
+0000020970 00000 n 
+0000025858 00000 n 
+0000026016 00000 n 
+0000030745 00000 n 
+0000030903 00000 n 
+0000036677 00000 n 
+0000036835 00000 n 
+0000041415 00000 n 
+0000041573 00000 n 
+trailer
+<< /Root 1 0 R /Size 24 /Info 23 0 R >>
+startxref
+41664
+%%EOF

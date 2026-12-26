@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this paper and its accompanying certificates."
+title: "One-bit Gray codes for q-decreasing words"
+type: software
+authors:
+  - name: "dIHlHIb"
+version: "0.1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "A constructive proof for integer q at least two, with a streaming generator, finite certificate checkers and a Lean 4 proof covering every integer q at least one. Produced with heavy use of AI systems. Not reviewed by a human expert."
+keywords:
+  - Gray codes
+  - constrained coding
+  - Hamiltonian paths
+  - binary words

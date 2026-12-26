@@ -1,0 +1,284 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.87in,top=0.88in,bottom=0.83in]{geometry}
+\usepackage{mathptmx,helvet,courier,xcolor}
+\definecolor{teal}{rgb}{0.03,0.32,0.35}
+\definecolor{ink}{rgb}{0.08,0.13,0.20}
+\definecolor{mist}{rgb}{0.93,0.96,0.97}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\Large\bfseries #1\par}\smallskip}
+\newcommand{\subhead}[1]{\par\smallskip{\sffamily\bfseries\color{teal} #1\par}}
+\newcommand{\result}[1]{\par\begingroup\setlength{\fboxsep}{7pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-14pt\relax}{#1}}\par\endgroup}
+\begin{document}
+\color{ink}
+\raggedbottom
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+{\sffamily\LARGE\bfseries One-bit Gray codes for q-decreasing words\par}
+
+{\large\color{teal} dIHlHIb\par}
+
+\heading{1   The question and the result}
+
+Baril, Kirgizov and Vajnovszki [1] proved that one bit suffices for q = 1 and three bits suffice for all positive integers q. Their Conjecture 1 asks whether one bit always suffices. We take q integral, as in Kirgizov [2] and problem P16 of the survey [5]. Wong, Liu, Lam and Im [3] gave a cyclic two-bit order for all real q $>$ 0. Liu and coauthors [4, Theorem 21] state a constant amortized time bound for two-bit generation and defer the details. A two-bit step need not split into one-bit steps inside the set without repetition.
+
+In a binary word consider each entire run of a $>$ 0 zeros and the entire run of b ones immediately after it. Use b = 0 for trailing zeros. The word is q-decreasing if b $<$ qa for every such pair, including pairs ending at the last bit. Initial ones are free. Write W(q,n) for the set of these words of length n. At n = 0 this set contains just the empty word.
+
+\result{THEOREM 1    For all integers q $\geq$ 1 and n $\geq$ 0, the words of W(q,n) admit a listing without repetitions in which consecutive words differ in exactly one coordinate. For q $\geq$ 2 the construction below has both ends zero beyond the first four coordinates, or beyond the first three when q $\geq$ 3.}
+
+This proves the integer conjecture. We use [1, Theorem 4] for q = 1 and the singleton list at n = 0. For q $\geq$ 2 the two text files certify an induction and give a generator with constant amortized work per word for flip output, as specified in Section 7. The central step is to cover all local trees by finitely many cases while retaining enough information about their endpoints.
+
+\subhead{Example}
+
+For q = 2 and n = 4, the generator visits the following thirteen words. Read across the line break.
+
+\begingroup\small
+\begin{verbatim}
+0000  0100  0101  0001  0011  0010
+1010  1110  1111  1101  1001  1000  1100
+\end{verbatim}
+\endgroup
+Here the join changes the first bit. At q = 2 and n = 10 no one-bit listing keeps every prefix class contiguous. To check this, start each leaf with its singleton path and at each fork join every pair of child paths in both orders whenever the boundary words agree after the fork bit. Keeping just the possible ordered ends is exact. The root counts at lengths 8, 9, 10 are 2, 2, 0 (test.cjs). Our construction can subdivide the two halves before choosing an order. It reads three tree levels to choose end conditions and three further levels to justify them.
+
+\subhead{Verification status}
+
+The proofs, programs and text were produced with heavy use of AI systems. An independent AI review rederived the proofs and replayed the certificates with separate code. No human expert or journal has reviewed this work.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{2   A residual language and its sign}
+
+Fix q $\geq$ 2 and put L = q + 2. Each node in the prefix tree describes a set of admissible suffixes of some remaining length r. We use two kinds of state.
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}B(i) permits fewer than i leading ones, followed by the usual constraint from the first zero onward. The index i is a positive integer or $\infty$. The initial state is B($\infty$).\par}
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}F(a) records a positive run of a zeros immediately preceding the suffix. Further zeros extend this run. All indices a are positive integers.\par}
+
+At r = 0 every state accepts just the empty word. At r $>$ 0, use the following children, decreasing r by one. A missing child means no words. The expression $\infty$ - 1 means $\infty$.
+
+\begingroup\small
+\begin{verbatim}
+state       after 0        after 1
+B(i)        F(1)           B(i-1) if i > 1, else missing
+F(a)        F(a+1)         B(qa-1)
+\end{verbatim}
+\endgroup
+The last entry follows because after one 1 there may be fewer than qa - 1 further ones. This also proves by scanning a word that the initial tree has exactly W(q,n) as its leaves.
+
+\subhead{Lemma 2   Signs of the suffix sets}
+
+For an integer t, define D(t) as the indicator that t is nonnegative and divisible by L. Define C(t) as the indicator that t is nonnegative and has residue 0 or L - 1. Both are zero on negative arguments, including negative $\infty$.
+
+The sign of a state is its number of even-weight suffixes minus its number of odd-weight suffixes. Multiplying that sign by (-1)\textsuperscript{r} gives the following normalized value.
+
+\begingroup\small
+\begin{verbatim}
+B(i)       C(r) - C(r-i)
+F(a)       D(r) - D(r-qa)
+\end{verbatim}
+\endgroup
+In particular each sign belongs to \{-1,0,1\}. For the proof, at r = 0 both expressions are 1. At positive r the normalized value is the value at the 1-child minus the value at the 0-child. Use 0 for an absent child. The following identities verify the recursion.
+
+\begingroup\small
+\begin{verbatim}
+C(r-1) - D(r-1) = D(r)
+D(r-1-q) = C(r) - D(r)
+C(t) - D(t-L+1) = D(t)     for every integer t
+\end{verbatim}
+\endgroup
+Indeed the B row gives D(r) + D(r-1-q) - C(r-i), also when i = 1. The F row gives D(r) - C(r-qa) + D(r-qa-L+1). This proves both formulas. We use ordinary signs in all tree labels below.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{3   Certifying paths with fixed ends}
+
+Truncate the prefix tree at depth h. Mark every terminal by E, even at the cutoff. Mark a nonterminal at the cutoff by its sign (+, 0 or -). Above the cutoff write (xy) for a node with zero child x and one child y, using \_ for a missing child. Call the depth-three description the type. The depth-six description determines the type at every present prefix of length at most three. To recover a sign, use 1 at E, 0 for missing and the sign at the 0-child minus that at the 1-child at a fork.
+
+For endpoint codes, the leftmost symbol is bit zero. A nonnegative integer u specifies the word of length r with these low bits, padded on the right with zeros. It is required that u $<$ 2\textsuperscript{r}. The certificate assigns some types a set of unordered pairs uv. Each pair requires a spanning path with those endpoints for every occurrence of the type. We can reverse a path to use either orientation.
+
+\subhead{Local test}
+
+For each depth-six description and each required pair at its root, choose one of the listed routes. A route is a sequence of triples (p,x,y).
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}The binary digits of p after the leading 1 specify a present prefix P of length one to three, in reading order. The selected prefixes must partition the leaves. Check that every present branch down to depth three or earlier termination has exactly one selected ancestor, counting itself. Repeated selections are forbidden.\par}
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}The type at P must require the pair xy, in either order. Let b(P) be the endpoint code of P and d its length. The corresponding piece starts and ends at the following codes.\par}
+
+\begingroup\small
+\begin{verbatim}
+attach(P,x) = b(P) + 2^d x      and      attach(P,y)
+\end{verbatim}
+\endgroup
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}The first start and last end must equal u and v. At every join the exclusive-or of the preceding end and the next start must be a positive power of two.\par}
+
+At E require exactly 00, with no route. At every initial type require at least one pair meeting the bound in Section 6.1. The cover must preserve which descriptions are needed as initial ones.
+
+\result{LIFTING LEMMA    If these tests pass on a cover of all actual depth-six descriptions, every required pair is realized.}
+
+Induct on r. At E take the singleton list. Every selected prefix has positive length. By induction its suffix path exists with both codes in range. Prepending P gives exactly the two attached codes, now in range for r. The partition gives coverage and uniqueness, and the join test gives distance one. Concatenation proves the assertion, including the endpoint bound. A type with no requirement costs nothing and cannot be used as a piece.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{4   Which descriptions must be checked?}
+
+The next two sections give a finite cover. It may include descriptions that never occur. In generating the cover, r always denotes the length at the root of the local tree. Use the transition table in Section 2 to depth six or termination. When r $>$ 6, put m = r - 6. At a depth-six leaf use the ordinary sign from Lemma 2, including the factor (-1)\textsuperscript{m}. We call the subtracted indicator in the normalized formula the loss.
+
+\subhead{4.1   The initial state of a local tree}
+
+Always include B($\infty$), the only state needed to mark initial types for the theorem. Also include B(i) for 1 $\leq$ i $\leq$ 6 and F(a) for qa $\leq$ 6. The following extra cases suffice for all remaining indices.
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}For finite i $>$ 6, use B(7) for the shape. At the leaf 111111 allow loss 1 as well as 0. Elsewhere the first zero erases the initial bound. Loss 0 on that exceptional leaf gives the B($\infty$) tree.\par}
+
+{\hangindent=1.4em\hangafter=1\makebox[1.4em][l]{\color{teal}\textbullet}For qa $>$ 6, use F(7) for the shape. If a 1 is immediately followed by a 0 in the prefix, the state has reset to F(1) there. Only prefixes consisting of j zeros and then 6 - j ones retain information about a. At these seven leaves use a joint pattern of losses as specified below.\par}
+
+When r $\leq$ 6 all present leaves are terminals. Use just the shapes and ignore loss choices. For a large B or F index the first six bits cannot exhaust the allowance before a reset. Conversely a small B(i) with i $\leq$ 6 cannot reach depth six on ones alone. Thus every surviving six-bit path from a finite small B has reached a zero and reset.
+
+\subhead{4.2   The seven exceptional leaves}
+
+For a true F(a) with qa $>$ 6 put t = r - qa. After j zeros and 6 - j ones the state for j $<$ 6 is B(q(a+j) - (6-j)). At j = 6 it is F(a+6). The losses therefore form this vector.
+
+\begingroup\small
+\begin{verbatim}
+position j = 0,...,5     C(t - j(q+1))
+position j = 6           D(t - 6(q+1))
+\end{verbatim}
+\endgroup
+For fixed q, take every vector arising from -1 $\leq$ t $<$ 7L, independently of r. Indeed negative t gives the zero vector. For t $\geq$ 7L one may replace t by the congruent integer in [6L,7L). All arguments then stay nonnegative. This proves the claimed coverage of initial states of local trees, without a bound on their true indices.
+
+\subhead{Example of a reset}
+
+From a large F state the prefix 001111 keeps the old parameter. Its loss is C(t - 2(q+1)). In contrast 001101 resets at the fifth bit and ends in B(q-1). This leaf uses C(m-q+1) irrespective of the old zero count. Only the seven prefixes with no reset need the joint pattern.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{5   Bounding the two remaining parameters}
+
+\result{FINITE COVER LEMMA    It suffices to generate the descriptions of Section 4 for 2 $\leq$ q $\leq$ 14 and 0 $\leq$ r $\leq$ 6 + 8L, using separate tables for q = 2 and q $\geq$ 3.}
+
+For fixed q, if m = r - 6 exceeds 8L, replace m by the integer in (6L,8L] congruent modulo 2L. This preserves its parity. After a reset, ordinary losses at depth six have arguments m - i or m - qa with the subtracted index at most 6q. Indeed, at most six zeros can have accumulated. Large finite parameters without a reset use the exceptional rule. A small initial F can also reach a zero count exceeding six without a reset, so we detail that boundary next.
+
+\subhead{Small initial F with no reset}
+
+If the initial a satisfies qa $\leq$ 6, its later bound is at most qa + 6q $\leq$ 6 + 6q $<$ 6L. Thus the same replacement is valid in this case as well. Ordinary indicators are unchanged since all the affected arguments remain nonnegative. The independent exceptional choices need no adjustment.
+
+\subhead{Large q}
+
+Suppose q $>$ 14. Use q' = 13 for odd q and 14 for even q, and put L' = q' + 2. A reset within six bits cannot exhaust a new allowance. There are no small initial F states. Thus the shape is preserved, also when r $\leq$ 6. For r $>$ 6 we may assume 1 $\leq$ m $\leq$ 8L. Write
+
+\begingroup\small
+\begin{verbatim}
+m = zL - h,       1 <= z <= 8,       0 <= h < L.
+\end{verbatim}
+\endgroup
+The ordinary indicators at depth six are D(m), C(m) and losses after a reset. After a reset there is a final block of a $\geq$ 1 zeros followed by b $\geq$ 0 ones with a+b $\leq$ 6. Its loss is D(m-qa) when b = 0, and C(m-qa+b) otherwise. For the D test use c = 0. For the C test try c = 0 and 1, where 1 detects residue L - 1. A hit occurs exactly when
+
+\begingroup\small
+\begin{verbatim}
+h = 2a + b + c       and       z >= a + c.
+\end{verbatim}
+\endgroup
+Indeed the argument is (z-a)L + 2a + b - h and must equal a nonnegative multiple of L minus c, with the result nonnegative. The offset is at most 12. The baseline tests have the same rule with a = b = 0 and their own choices of c.
+
+\subhead{Why the offset stops at twelve}
+
+If b = 0 the offset is 2a $\leq$ 12. Otherwise 2a + b + c $\leq$ 2(a+b) since c $\leq$ 1 $\leq$ b. In particular the all-zero prefix from a B state reaches a = 6. Discarding the offset 12 would miss this boundary case.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{6   Completion of the finite proof}
+
+Set h' = h when h $\leq$ 12. Otherwise choose h' from 13,14 of the same parity as h. Both choices are below L'. Take m' = zL' - h'. It lies in [1,8L'], preserves the parity of m and gives exactly the same hits. This handles every ordinary label, including new runs starting at the very first zero of a B state. The free root stays free, so initial descriptions are covered as initial ones.
+
+For the large F exceptions write nonnegative t = wL - f with 0 $\leq$ f $<$ L. At position j the argument is
+
+\begingroup\small
+\begin{verbatim}
+(w-j)L + j - f.
+\end{verbatim}
+\endgroup
+The hit test is f = j + c and w $\geq$ j + c, where c = 0 or 1 for j $<$ 6 and only c = 0 for j = 6. This uses q+1 = L-1 and L $>$ 12. If f $>$ 6 the vector is zero. Otherwise keeping f and w with L' in place of L gives the same vector. If needed use the reduction of Section 4.2. Negative t gives zero directly. This finishes the finite cover lemma.
+
+\subhead{6.1   Certificate and results}
+
+Use two.txt for q = 2 and many.txt for the remaining q $\geq$ 3. A line gives a type, two endpoint digits in increasing or equal order, and space-separated alternative routes. Each route concatenates triples of single digits in base 32, with alphabet 0 through 9 then a through v. The rules in Section 3 are sufficient to check the entire data set.
+
+\begingroup\small
+\begin{verbatim}
+                                      two.txt    many.txt
+distinct depth-six descriptions           233        1855
+types at their roots                       62         146
+initial types                               9          26
+required pairs, including E               131         307
+alternative routes                        167         806
+nonterminal description/pair checks       550        5939
+\end{verbatim}
+\endgroup
+\subhead{Replay procedure}
+
+\begingroup\small
+\begin{verbatim}
+for each tree in the cover, and each pair for its type
+    at E check the singleton rule
+    otherwise find a listed route passing all local tests
+for each initial type check the existence of a short pair
+\end{verbatim}
+\endgroup
+The supplied verify.cjs enumerates the cover, decodes the files and checks all these obligations. Every listed alternative passes on at least one description. No search heuristic enters verification. The lifting lemma proves existence at each initial type. Each initial type has a pair with both codes below 16 in two.txt or below 8 in many.txt, respectively. The checker also tests these bounds. With the known q = 1 case this proves Theorem 1.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{7   Using the construction}
+
+\subhead{Reading a rule}
+
+In the four-bit example, the type is (((00)(0\_))((0+)(00))). The line for endpoints 03 has route 202321. Its first triple uses prefix 0 and suffix codes 0 to 2. The second uses prefix 1 and codes 2 to 1. Thus the join is from 0010 to 1010 and the final word is 1100. This illustrates both the reading order of a prefix and the opposite numerical convention for the suffix bits.
+
+\subhead{Generating flip positions}
+
+At each node compute the types down to three levels below it, using Lemma 2 at the cutoffs. Choose a passing route. Traverse its pieces in order, reversing a subpath when necessary. Between pieces emit the position of the only set bit of the exclusive-or of the preceding end and the next start, translated by the length of the current prefix. This yields an initial word and a stream of single-coordinate updates.
+
+The encoder checks child availability and coverage at run time. Each stored route passed on at least one description. Its selected prefixes are therefore distinct and prefix-free, and its endpoint and join tests depend only on the triples. These properties survive reversal and hold wherever the route is used.
+
+Fix an integer q $\geq$ 2. After reading q, cap it at max(2,n+1). If this changes q, both languages are the full cube since b $\leq$ n-1 in every tested pair. Only lengths 0 and 1 can change table groups, and the endpoint bounds are automatic there. State indices and products are bounded by a quadratic in n+1. Assume a word RAM with constant-time integer arithmetic including remainder on words of O(log(n+2)) bits, wide enough for these quantities. The tables are fixed. Each call inspects boundedly many nodes and alternatives and issues at most seven flips of its own.
+
+A one-piece route is possible only at B(1), since a single nonempty prefix cannot cover two branches. Its piece must be the zero child F(1), which either terminates or branches. Thus unary calls never follow each other. With M leaves there are at most M-1 branching calls and at most 2M-1 unary calls, by charging each unary call to its distinct nonunary child. Each leaf gives one word. There are M-1 flips and O(M) operations, including O(n+1) initialization if the initial word is expanded, since all n+1 words consisting of ones followed by zeros occur. The stack uses O(n+1) machine words. This proves constant amortized time per word for flip output, uniform in the capped parameter.
+
+\subhead{How the tables were found}
+
+For each type we tried short endpoint codes of the correct parity. We repeatedly discarded pairs lacking a route on one of the descriptions of that type. A search through disjoint prefix pieces tests this condition. We then chose a short pair per initial type and closed the list under the child pairs of chosen witnesses. This explains the compact data files. The proof needs only their contents.
+
+\subhead{Limits}
+
+The order is linear. We make no claim of cyclicity, bounded worst-case delay, or constant amortized generation at q = 1. The time bound excludes input parsing, I/O and expansion of each word. The executable encoder covers q $\geq$ 2 and has finite machine limits. The integer theorem has no upper bound on n or q.
+
+\clearpage
+{\sffamily\footnotesize\bfseries\color{teal} CONSTRAINED CODES \quad / \quad COMBINATORIAL GENERATION\hfill dIHlHIb\par\hrule}\medskip
+\heading{8   Scope and verification}
+
+\subhead{Which conjecture?}
+
+Conjecture 1 of [1] prints q $\geq$ 1 without a domain symbol. The paper uses q+1 as a word length. The later journal restatement [2, Conjecture 4.1] specifies positive integers q and n $\geq$ 0. The survey [5] uses reversed words, which preserve Hamming distance. Dovgal and Kirgizov [6] discuss the outstanding case of natural q greater than one. Kirgizov [7, Conjecture 22] again states the question for positive integers.
+
+Extending the inequality to real parameters changes the answer even above one. For q = 3/2 and n = 7 there are 37 words of even weight and 39 of odd weight. To reproduce these counts, scan the 128 binary words and reject any pair of runs with 2b $\geq$ 3a. Every flip changes weight parity, so the counts in a one-bit listing could differ by at most one.
+
+\subhead{What the checks establish}
+
+The argument for unbounded parameters is in Sections 2--6. The file independent.py checks the finite obligations using ordered arrays of leaves and disjoint intervals. It also expands routes and checks small listings against maximal runs directly, including a separate test of the cited construction at q = 1. These listing tests are diagnostics. The theorem relies on the lifting argument, finite cover and certificate data for q $\geq$ 2 and on [1] for q = 1.
+
+\subhead{References}
+
+{\small [1] J.-L. Baril, S. Kirgizov and V. Vajnovszki. Gray codes for Fibonacci q-decreasing words. Theoretical Computer Science 927 (2022), 120--132. See arXiv:2010.09505v2, Definition 1, Theorem 4 and Conjecture 1, pp. 3, 15--16.\par}
+
+{\small [2] S. Kirgizov. Q-bonacci words and numbers. Fibonacci Quarterly 60(5), 2022, Conjecture 4.1, p. 193.\par}
+
+{\small [3] D. Wong, B. Liu, C.-T. Lam and M. Im. Generating Cyclic 2-Gray Codes for Fibonacci q-Decreasing Words. WALCOM 2024. doi:10.1007/978-981-97-0566-5\_8.\par}
+
+{\small [4] B. Liu, D. Wong, C.-T. Lam and S.-K. Im. Generating a Cyclic 2-Gray Code for Lucas Words in Constant Amortized Time. CPM 2025, article 22, Section 5. doi:10.4230/LIPIcs.CPM.2025.22.\par}
+
+{\small [5] T. M\"utze. Combinatorial Gray codes --- an updated survey. arXiv:2202.01280v4, Section 3.16, p. 19.\par}
+
+{\small [6] S. Dovgal and S. Kirgizov. Structure and growth of R-bonacci words. Electronic Journal of Combinatorics 32(3), P3.32, 2025. See arXiv:2310.01213, p. 3.\par}
+
+{\small [7] S. Kirgizov. Combinatorial contemplations. Habilitation manuscript, Dijon, 2026, pp. 71, 92.\par}
+\end{document}
